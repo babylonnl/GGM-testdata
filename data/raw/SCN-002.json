@@ -1,0 +1,45 @@
+{
+  "scenario_id": "SCN-002",
+  "title": "Omgewaaide boom",
+  "variant": "ruw",
+  "records": [
+    {
+      "source": "gemeente_melding",
+      "record_id": "GEM-SCN-002",
+      "date": "2026-08-23",
+      "location": "Testlaan 24, Delft",
+      "asset_id": "BOOM-5521",
+      "description": "omgewaaide boom gemeld",
+      "reporter": "anoniem",
+      "classification": "intern"
+    },
+    {
+      "source": "interne_werkorder",
+      "record_id": "WO-SCN-002",
+      "date": "23-08-2026",
+      "location": "Testlaan 24, Delft",
+      "asset_id": "BOOM-5521",
+      "description": "Werkorder: omgewaaide boom gemeld",
+      "classification": "intern"
+    },
+    {
+      "source": "schadeclaim",
+      "record_id": "SCH-SCN-002",
+      "date": "23/08/2026",
+      "location": "Testlaan 24, Delft",
+      "asset_id": "BOOM-5521",
+      "claimant": "Sam Demo",
+      "description": "schade aan auto en woning",
+      "classification": "vertrouwelijk"
+    },
+    {
+      "source": "herstelbedrijf",
+      "record_id": "HRB-SCN-002",
+      "date": "2026-08-23",
+      "location": "Delft",
+      "person": "Sam Demo",
+      "description": "herstelwerkzaamheden aan voertuig",
+      "classification": "vertrouwelijk"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "scenario_id": "SCN-010",
+  "title": "Losse stoeptegel bij parkeergarage",
+  "variant": "ruw",
+  "records": [
+    {
+      "source": "gemeente_melding",
+      "record_id": "GEM-SCN-010",
+      "date": "2026-09-05",
+      "location": "Parkpad 6, Rotterdam",
+      "asset_id": "TEGEL-6630",
+      "description": "losse stoeptegel parkeergarage gemeld",
+      "reporter": "anoniem",
+      "classification": "intern"
+    },
+    {
+      "source": "interne_werkorder",
+      "record_id": "WO-SCN-010",
+      "date": "05-09-2026",
+      "location": "Parkpad 6, Rotterdam",
+      "asset_id": "TEGEL-6630",
+      "description": "Werkorder: losse stoeptegel parkeergarage gemeld",
+      "classification": "intern"
+    },
+    {
+      "source": "schadeclaim",
+      "record_id": "SCH-SCN-010",
+      "date": "05/09/2026",
+      "location": "Parkpad 6, Rotterdam",
+      "asset_id": "TEGEL-6630",
+      "claimant": "Dakota Voorbeeld",
+      "description": "voertuigschade na val",
+      "classification": "vertrouwelijk"
+    },
+    {
+      "source": "herstelbedrijf",
+      "record_id": "HRB-SCN-010",
+      "date": "2026-09-05",
+      "location": "Rotterdam",
+      "person": "Dakota Voorbeeld",
+      "description": "reparatie voertuig",
+      "classification": "vertrouwelijk"
+    }
+  ]
+}

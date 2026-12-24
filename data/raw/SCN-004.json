@@ -1,0 +1,45 @@
+{
+  "scenario_id": "SCN-004",
+  "title": "Gat in wegdek",
+  "variant": "ruw",
+  "records": [
+    {
+      "source": "gemeente_melding",
+      "record_id": "GEM-SCN-004",
+      "date": "2026-04-18",
+      "location": "Demohof 5, Amsterdam",
+      "asset_id": "WEG-9904",
+      "description": "gat in wegdek gemeld",
+      "reporter": "anoniem",
+      "classification": "intern"
+    },
+    {
+      "source": "interne_werkorder",
+      "record_id": "WO-SCN-004",
+      "date": "18-04-2026",
+      "location": "Demohof 5, Amsterdam",
+      "asset_id": "WEG-9904",
+      "description": "Werkorder: gat in wegdek gemeld",
+      "classification": "intern"
+    },
+    {
+      "source": "schadeclaim",
+      "record_id": "SCH-SCN-004",
+      "date": "18/04/2026",
+      "location": "Demohof 5, Amsterdam",
+      "asset_id": "WEG-9904",
+      "claimant": "Jordan Voorbeeld",
+      "description": "persoons- en voertuigschade na val motorrijder",
+      "classification": "vertrouwelijk"
+    },
+    {
+      "source": "herstelbedrijf",
+      "record_id": "HRB-SCN-004",
+      "date": "2026-04-18",
+      "location": "Amsterdam",
+      "person": "Jordan Voorbeeld",
+      "description": "reparatie motorfiets",
+      "classification": "vertrouwelijk"
+    }
+  ]
+}

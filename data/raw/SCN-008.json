@@ -1,0 +1,45 @@
+{
+  "scenario_id": "SCN-008",
+  "title": "Losse stoeptegel bij bushalte",
+  "variant": "ruw",
+  "records": [
+    {
+      "source": "gemeente_melding",
+      "record_id": "GEM-SCN-008",
+      "date": "2026-02-27",
+      "location": "Haltepad 4, Delft",
+      "asset_id": "TEGEL-7751",
+      "description": "losse stoeptegel bij bushalte gemeld",
+      "reporter": "anoniem",
+      "classification": "intern"
+    },
+    {
+      "source": "interne_werkorder",
+      "record_id": "WO-SCN-008",
+      "date": "27-02-2026",
+      "location": "Haltepad 4, Delft",
+      "asset_id": "TEGEL-7751",
+      "description": "Werkorder: losse stoeptegel bij bushalte gemeld",
+      "classification": "intern"
+    },
+    {
+      "source": "schadeclaim",
+      "record_id": "SCH-SCN-008",
+      "date": "27/02/2026",
+      "location": "Haltepad 4, Delft",
+      "asset_id": "TEGEL-7751",
+      "claimant": "Riley Test",
+      "description": "schadeclaim buspassagier",
+      "classification": "vertrouwelijk"
+    },
+    {
+      "source": "ov_operator",
+      "record_id": "OV-SCN-008",
+      "date": "2026-02-27",
+      "location": "Delft",
+      "person": "Riley Test",
+      "description": "incidentregistratie buspassagier",
+      "classification": "vertrouwelijk"
+    }
+  ]
+}

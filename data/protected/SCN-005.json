@@ -1,0 +1,62 @@
+{
+  "scenario_id": "SCN-005",
+  "title": "Gladde stoep door bladval",
+  "variant": "beschermd",
+  "privacy_measures": [
+    "datum_gegeneraliseerd_naar_maand",
+    "locatie_geaggregeerd_naar_regio",
+    "afzonderlijke_pseudoniemen_per_bron",
+    "geen_koppeltabel_tussen_bronnen"
+  ],
+  "records": [
+    {
+      "source": "gemeente_melding",
+      "record_id": "GEM-P-SCN-005",
+      "date_period": "2026-10",
+      "location_region": "Rotterdam",
+      "asset_pseudonym": "AS-GEM-005",
+      "description": "gladde stoep door bladval gemeld",
+      "classification": "intern",
+      "access_roles": [
+        "ambtenaar",
+        "raadslid"
+      ]
+    },
+    {
+      "source": "interne_werkorder",
+      "record_id": "WO-P-SCN-005",
+      "date_period": "2026-10",
+      "location_region": "Rotterdam",
+      "asset_pseudonym": "AS-WO-005",
+      "description": "Werkorder: gladde stoep door bladval gemeld",
+      "classification": "intern",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    },
+    {
+      "source": "schadeclaim",
+      "record_id": "SCH-P-SCN-005",
+      "date_period": "2026-10",
+      "location_region": "Rotterdam",
+      "claimant_pseudonym": "PER-CLAIM-005",
+      "description": "valincident en letsel",
+      "classification": "vertrouwelijk",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    },
+    {
+      "source": "schoonmaakbedrijf",
+      "record_id": "SCH-P-SCN-005",
+      "date_period": "2026-10",
+      "location_region": "Rotterdam",
+      "person_pseudonym": "PER-SCH-005",
+      "description": "schoonmaakwerkzaamheden",
+      "classification": "vertrouwelijk",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    }
+  ]
+}

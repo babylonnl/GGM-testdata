@@ -1,0 +1,44 @@
+[
+  {
+    "pattern_id": "NEWS-001",
+    "source_type": "regionaal_nieuws",
+    "title_fictief": "Boom valt op auto en woning",
+    "date_period": "2026-08",
+    "location_region": "Delft",
+    "event_type": "omgewaaide_boom",
+    "classification": "openbaar",
+    "access_roles": [
+      "burger",
+      "ambtenaar",
+      "raadslid"
+    ]
+  },
+  {
+    "pattern_id": "NEWS-002",
+    "source_type": "regionaal_nieuws",
+    "title_fictief": "Motorrijder gewond na eenzijdig ongeval",
+    "date_period": "2026-04",
+    "location_region": "Utrecht",
+    "event_type": "verkeersongeval_wegdek",
+    "classification": "openbaar",
+    "access_roles": [
+      "burger",
+      "ambtenaar",
+      "raadslid"
+    ]
+  },
+  {
+    "pattern_id": "NEWS-003",
+    "source_type": "regionaal_nieuws",
+    "title_fictief": "Meldingen over losse stoeptegels",
+    "date_period": "2026-11",
+    "location_region": "Almere",
+    "event_type": "onderhoud_stoep",
+    "classification": "openbaar",
+    "access_roles": [
+      "burger",
+      "ambtenaar",
+      "raadslid"
+    ]
+  }
+]

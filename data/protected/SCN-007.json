@@ -1,0 +1,62 @@
+{
+  "scenario_id": "SCN-007",
+  "title": "Losse stoeptegel bij winkel",
+  "variant": "beschermd",
+  "privacy_measures": [
+    "datum_gegeneraliseerd_naar_maand",
+    "locatie_geaggregeerd_naar_regio",
+    "afzonderlijke_pseudoniemen_per_bron",
+    "geen_koppeltabel_tussen_bronnen"
+  ],
+  "records": [
+    {
+      "source": "gemeente_melding",
+      "record_id": "GEM-P-SCN-007",
+      "date_period": "2026-06",
+      "location_region": "Almere",
+      "asset_pseudonym": "AS-GEM-007",
+      "description": "losse stoeptegel bij winkel gemeld",
+      "classification": "intern",
+      "access_roles": [
+        "ambtenaar",
+        "raadslid"
+      ]
+    },
+    {
+      "source": "interne_werkorder",
+      "record_id": "WO-P-SCN-007",
+      "date_period": "2026-06",
+      "location_region": "Almere",
+      "asset_pseudonym": "AS-WO-007",
+      "description": "Werkorder: losse stoeptegel bij winkel gemeld",
+      "classification": "intern",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    },
+    {
+      "source": "schadeclaim",
+      "record_id": "SCH-P-SCN-007",
+      "date_period": "2026-06",
+      "location_region": "Almere",
+      "claimant_pseudonym": "PER-CLAIM-007",
+      "description": "letselschade claim winkel",
+      "classification": "vertrouwelijk",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    },
+    {
+      "source": "incidentregistratie",
+      "record_id": "INC-P-SCN-007",
+      "date_period": "2026-06",
+      "location_region": "Almere",
+      "person_pseudonym": "PER-INC-007",
+      "description": "incidentregistratie winkel",
+      "classification": "vertrouwelijk",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    }
+  ]
+}

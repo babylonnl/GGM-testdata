@@ -1,0 +1,45 @@
+{
+  "scenario_id": "SCN-001",
+  "title": "Losse stoeptegel",
+  "variant": "ruw",
+  "records": [
+    {
+      "source": "gemeente_melding",
+      "record_id": "GEM-SCN-001",
+      "date": "2026-03-14",
+      "location": "Voorbeeldstraat 12, Almere",
+      "asset_id": "TEGEL-8842",
+      "description": "losse stoeptegel gemeld",
+      "reporter": "anoniem",
+      "classification": "intern"
+    },
+    {
+      "source": "interne_werkorder",
+      "record_id": "WO-SCN-001",
+      "date": "14-03-2026",
+      "location": "Voorbeeldstraat 12, Almere",
+      "asset_id": "TEGEL-8842",
+      "description": "Werkorder: losse stoeptegel gemeld",
+      "classification": "intern"
+    },
+    {
+      "source": "schadeclaim",
+      "record_id": "SCH-SCN-001",
+      "date": "14/03/2026",
+      "location": "Voorbeeldstraat 12, Almere",
+      "asset_id": "TEGEL-8842",
+      "claimant": "Alex Voorbeeld",
+      "description": "persoonsletsels na val",
+      "classification": "vertrouwelijk"
+    },
+    {
+      "source": "ziekenhuis",
+      "record_id": "ZKH-SCN-001",
+      "date": "2026-03-14",
+      "location": "Almere",
+      "person": "Alex Voorbeeld",
+      "description": "behandelingskosten na valincident",
+      "classification": "vertrouwelijk"
+    }
+  ]
+}

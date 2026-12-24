@@ -1,0 +1,45 @@
+{
+  "scenario_id": "SCN-009",
+  "title": "Gebroken fietspad door boomwortels",
+  "variant": "ruw",
+  "records": [
+    {
+      "source": "gemeente_melding",
+      "record_id": "GEM-SCN-009",
+      "date": "2026-07-30",
+      "location": "Wortelweg 9, Amsterdam",
+      "asset_id": "FIETS-4482",
+      "description": "beschadigd fietspad gemeld",
+      "reporter": "anoniem",
+      "classification": "intern"
+    },
+    {
+      "source": "interne_werkorder",
+      "record_id": "WO-SCN-009",
+      "date": "30-07-2026",
+      "location": "Wortelweg 9, Amsterdam",
+      "asset_id": "FIETS-4482",
+      "description": "Werkorder: beschadigd fietspad gemeld",
+      "classification": "intern"
+    },
+    {
+      "source": "schadeclaim",
+      "record_id": "SCH-SCN-009",
+      "date": "30/07/2026",
+      "location": "Wortelweg 9, Amsterdam",
+      "asset_id": "FIETS-4482",
+      "claimant": "Charlie Demo",
+      "description": "fysiotherapie na fietsongeval",
+      "classification": "vertrouwelijk"
+    },
+    {
+      "source": "fysiotherapie",
+      "record_id": "FIZ-SCN-009",
+      "date": "2026-07-30",
+      "location": "Amsterdam",
+      "person": "Charlie Demo",
+      "description": "behandelingskosten",
+      "classification": "vertrouwelijk"
+    }
+  ]
+}

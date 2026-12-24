@@ -1,0 +1,45 @@
+{
+  "scenario_id": "SCN-006",
+  "title": "Open rioolput",
+  "variant": "ruw",
+  "records": [
+    {
+      "source": "gemeente_melding",
+      "record_id": "GEM-SCN-006",
+      "date": "2026-05-21",
+      "location": "Putlaan 8, Utrecht",
+      "asset_id": "PUT-6620",
+      "description": "open rioolput gemeld",
+      "reporter": "anoniem",
+      "classification": "intern"
+    },
+    {
+      "source": "interne_werkorder",
+      "record_id": "WO-SCN-006",
+      "date": "21-05-2026",
+      "location": "Putlaan 8, Utrecht",
+      "asset_id": "PUT-6620",
+      "description": "Werkorder: open rioolput gemeld",
+      "classification": "intern"
+    },
+    {
+      "source": "schadeclaim",
+      "record_id": "SCH-SCN-006",
+      "date": "21/05/2026",
+      "location": "Putlaan 8, Utrecht",
+      "asset_id": "PUT-6620",
+      "claimant": "Morgan Demo",
+      "description": "fietsongeval en letsel",
+      "classification": "vertrouwelijk"
+    },
+    {
+      "source": "herstelbedrijf",
+      "record_id": "HRB-SCN-006",
+      "date": "2026-05-21",
+      "location": "Utrecht",
+      "person": "Morgan Demo",
+      "description": "herstel fiets",
+      "classification": "vertrouwelijk"
+    }
+  ]
+}

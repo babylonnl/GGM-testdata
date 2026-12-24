@@ -1,0 +1,62 @@
+{
+  "scenario_id": "SCN-004",
+  "title": "Gat in wegdek",
+  "variant": "beschermd",
+  "privacy_measures": [
+    "datum_gegeneraliseerd_naar_maand",
+    "locatie_geaggregeerd_naar_regio",
+    "afzonderlijke_pseudoniemen_per_bron",
+    "geen_koppeltabel_tussen_bronnen"
+  ],
+  "records": [
+    {
+      "source": "gemeente_melding",
+      "record_id": "GEM-P-SCN-004",
+      "date_period": "2026-04",
+      "location_region": "Amsterdam",
+      "asset_pseudonym": "AS-GEM-004",
+      "description": "gat in wegdek gemeld",
+      "classification": "intern",
+      "access_roles": [
+        "ambtenaar",
+        "raadslid"
+      ]
+    },
+    {
+      "source": "interne_werkorder",
+      "record_id": "WO-P-SCN-004",
+      "date_period": "2026-04",
+      "location_region": "Amsterdam",
+      "asset_pseudonym": "AS-WO-004",
+      "description": "Werkorder: gat in wegdek gemeld",
+      "classification": "intern",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    },
+    {
+      "source": "schadeclaim",
+      "record_id": "SCH-P-SCN-004",
+      "date_period": "2026-04",
+      "location_region": "Amsterdam",
+      "claimant_pseudonym": "PER-CLAIM-004",
+      "description": "persoons- en voertuigschade na val motorrijder",
+      "classification": "vertrouwelijk",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    },
+    {
+      "source": "herstelbedrijf",
+      "record_id": "HRB-P-SCN-004",
+      "date_period": "2026-04",
+      "location_region": "Amsterdam",
+      "person_pseudonym": "PER-HRB-004",
+      "description": "reparatie motorfiets",
+      "classification": "vertrouwelijk",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    }
+  ]
+}

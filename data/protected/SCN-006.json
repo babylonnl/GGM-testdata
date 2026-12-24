@@ -1,0 +1,62 @@
+{
+  "scenario_id": "SCN-006",
+  "title": "Open rioolput",
+  "variant": "beschermd",
+  "privacy_measures": [
+    "datum_gegeneraliseerd_naar_maand",
+    "locatie_geaggregeerd_naar_regio",
+    "afzonderlijke_pseudoniemen_per_bron",
+    "geen_koppeltabel_tussen_bronnen"
+  ],
+  "records": [
+    {
+      "source": "gemeente_melding",
+      "record_id": "GEM-P-SCN-006",
+      "date_period": "2026-05",
+      "location_region": "Utrecht",
+      "asset_pseudonym": "AS-GEM-006",
+      "description": "open rioolput gemeld",
+      "classification": "intern",
+      "access_roles": [
+        "ambtenaar",
+        "raadslid"
+      ]
+    },
+    {
+      "source": "interne_werkorder",
+      "record_id": "WO-P-SCN-006",
+      "date_period": "2026-05",
+      "location_region": "Utrecht",
+      "asset_pseudonym": "AS-WO-006",
+      "description": "Werkorder: open rioolput gemeld",
+      "classification": "intern",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    },
+    {
+      "source": "schadeclaim",
+      "record_id": "SCH-P-SCN-006",
+      "date_period": "2026-05",
+      "location_region": "Utrecht",
+      "claimant_pseudonym": "PER-CLAIM-006",
+      "description": "fietsongeval en letsel",
+      "classification": "vertrouwelijk",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    },
+    {
+      "source": "herstelbedrijf",
+      "record_id": "HRB-P-SCN-006",
+      "date_period": "2026-05",
+      "location_region": "Utrecht",
+      "person_pseudonym": "PER-HRB-006",
+      "description": "herstel fiets",
+      "classification": "vertrouwelijk",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "scenario_id": "SCN-001",
+  "title": "Losse stoeptegel",
+  "variant": "beschermd",
+  "privacy_measures": [
+    "datum_gegeneraliseerd_naar_maand",
+    "locatie_geaggregeerd_naar_regio",
+    "afzonderlijke_pseudoniemen_per_bron",
+    "geen_koppeltabel_tussen_bronnen"
+  ],
+  "records": [
+    {
+      "source": "gemeente_melding",
+      "record_id": "GEM-P-SCN-001",
+      "date_period": "2026-03",
+      "location_region": "Almere",
+      "asset_pseudonym": "AS-GEM-001",
+      "description": "losse stoeptegel gemeld",
+      "classification": "intern",
+      "access_roles": [
+        "ambtenaar",
+        "raadslid"
+      ]
+    },
+    {
+      "source": "interne_werkorder",
+      "record_id": "WO-P-SCN-001",
+      "date_period": "2026-03",
+      "location_region": "Almere",
+      "asset_pseudonym": "AS-WO-001",
+      "description": "Werkorder: losse stoeptegel gemeld",
+      "classification": "intern",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    },
+    {
+      "source": "schadeclaim",
+      "record_id": "SCH-P-SCN-001",
+      "date_period": "2026-03",
+      "location_region": "Almere",
+      "claimant_pseudonym": "PER-CLAIM-001",
+      "description": "persoonsletsels na val",
+      "classification": "vertrouwelijk",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    },
+    {
+      "source": "ziekenhuis",
+      "record_id": "ZKH-P-SCN-001",
+      "date_period": "2026-03",
+      "location_region": "Almere",
+      "person_pseudonym": "PER-ZKH-001",
+      "description": "behandelingskosten na valincident",
+      "classification": "vertrouwelijk",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    }
+  ]
+}

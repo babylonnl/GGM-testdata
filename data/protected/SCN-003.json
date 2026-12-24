@@ -1,0 +1,62 @@
+{
+  "scenario_id": "SCN-003",
+  "title": "Defecte lantaarnpaal",
+  "variant": "beschermd",
+  "privacy_measures": [
+    "datum_gegeneraliseerd_naar_maand",
+    "locatie_geaggregeerd_naar_regio",
+    "afzonderlijke_pseudoniemen_per_bron",
+    "geen_koppeltabel_tussen_bronnen"
+  ],
+  "records": [
+    {
+      "source": "gemeente_melding",
+      "record_id": "GEM-P-SCN-003",
+      "date_period": "2026-11",
+      "location_region": "Utrecht",
+      "asset_pseudonym": "AS-GEM-003",
+      "description": "defecte lantaarnpaal gemeld",
+      "classification": "intern",
+      "access_roles": [
+        "ambtenaar",
+        "raadslid"
+      ]
+    },
+    {
+      "source": "interne_werkorder",
+      "record_id": "WO-P-SCN-003",
+      "date_period": "2026-11",
+      "location_region": "Utrecht",
+      "asset_pseudonym": "AS-WO-003",
+      "description": "Werkorder: defecte lantaarnpaal gemeld",
+      "classification": "intern",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    },
+    {
+      "source": "schadeclaim",
+      "record_id": "SCH-P-SCN-003",
+      "date_period": "2026-11",
+      "location_region": "Utrecht",
+      "claimant_pseudonym": "PER-CLAIM-003",
+      "description": "letselschade na verkeersongeval",
+      "classification": "vertrouwelijk",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    },
+    {
+      "source": "ziekenhuis",
+      "record_id": "ZKH-P-SCN-003",
+      "date_period": "2026-11",
+      "location_region": "Utrecht",
+      "person_pseudonym": "PER-ZKH-003",
+      "description": "behandelingskosten na verkeersongeval",
+      "classification": "vertrouwelijk",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    }
+  ]
+}

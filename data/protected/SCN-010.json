@@ -1,0 +1,62 @@
+{
+  "scenario_id": "SCN-010",
+  "title": "Losse stoeptegel bij parkeergarage",
+  "variant": "beschermd",
+  "privacy_measures": [
+    "datum_gegeneraliseerd_naar_maand",
+    "locatie_geaggregeerd_naar_regio",
+    "afzonderlijke_pseudoniemen_per_bron",
+    "geen_koppeltabel_tussen_bronnen"
+  ],
+  "records": [
+    {
+      "source": "gemeente_melding",
+      "record_id": "GEM-P-SCN-010",
+      "date_period": "2026-09",
+      "location_region": "Rotterdam",
+      "asset_pseudonym": "AS-GEM-010",
+      "description": "losse stoeptegel parkeergarage gemeld",
+      "classification": "intern",
+      "access_roles": [
+        "ambtenaar",
+        "raadslid"
+      ]
+    },
+    {
+      "source": "interne_werkorder",
+      "record_id": "WO-P-SCN-010",
+      "date_period": "2026-09",
+      "location_region": "Rotterdam",
+      "asset_pseudonym": "AS-WO-010",
+      "description": "Werkorder: losse stoeptegel parkeergarage gemeld",
+      "classification": "intern",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    },
+    {
+      "source": "schadeclaim",
+      "record_id": "SCH-P-SCN-010",
+      "date_period": "2026-09",
+      "location_region": "Rotterdam",
+      "claimant_pseudonym": "PER-CLAIM-010",
+      "description": "voertuigschade na val",
+      "classification": "vertrouwelijk",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    },
+    {
+      "source": "herstelbedrijf",
+      "record_id": "HRB-P-SCN-010",
+      "date_period": "2026-09",
+      "location_region": "Rotterdam",
+      "person_pseudonym": "PER-HRB-010",
+      "description": "reparatie voertuig",
+      "classification": "vertrouwelijk",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    }
+  ]
+}

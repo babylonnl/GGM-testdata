@@ -1,0 +1,45 @@
+{
+  "scenario_id": "SCN-003",
+  "title": "Defecte lantaarnpaal",
+  "variant": "ruw",
+  "records": [
+    {
+      "source": "gemeente_melding",
+      "record_id": "GEM-SCN-003",
+      "date": "2026-11-02",
+      "location": "Proefweg 7, Utrecht",
+      "asset_id": "LANT-3310",
+      "description": "defecte lantaarnpaal gemeld",
+      "reporter": "anoniem",
+      "classification": "intern"
+    },
+    {
+      "source": "interne_werkorder",
+      "record_id": "WO-SCN-003",
+      "date": "02-11-2026",
+      "location": "Proefweg 7, Utrecht",
+      "asset_id": "LANT-3310",
+      "description": "Werkorder: defecte lantaarnpaal gemeld",
+      "classification": "intern"
+    },
+    {
+      "source": "schadeclaim",
+      "record_id": "SCH-SCN-003",
+      "date": "02/11/2026",
+      "location": "Proefweg 7, Utrecht",
+      "asset_id": "LANT-3310",
+      "claimant": "Robin Test",
+      "description": "letselschade na verkeersongeval",
+      "classification": "vertrouwelijk"
+    },
+    {
+      "source": "ziekenhuis",
+      "record_id": "ZKH-SCN-003",
+      "date": "2026-11-02",
+      "location": "Utrecht",
+      "person": "Robin Test",
+      "description": "behandelingskosten na verkeersongeval",
+      "classification": "vertrouwelijk"
+    }
+  ]
+}

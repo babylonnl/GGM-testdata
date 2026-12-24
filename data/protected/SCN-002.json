@@ -1,0 +1,62 @@
+{
+  "scenario_id": "SCN-002",
+  "title": "Omgewaaide boom",
+  "variant": "beschermd",
+  "privacy_measures": [
+    "datum_gegeneraliseerd_naar_maand",
+    "locatie_geaggregeerd_naar_regio",
+    "afzonderlijke_pseudoniemen_per_bron",
+    "geen_koppeltabel_tussen_bronnen"
+  ],
+  "records": [
+    {
+      "source": "gemeente_melding",
+      "record_id": "GEM-P-SCN-002",
+      "date_period": "2026-08",
+      "location_region": "Delft",
+      "asset_pseudonym": "AS-GEM-002",
+      "description": "omgewaaide boom gemeld",
+      "classification": "intern",
+      "access_roles": [
+        "ambtenaar",
+        "raadslid"
+      ]
+    },
+    {
+      "source": "interne_werkorder",
+      "record_id": "WO-P-SCN-002",
+      "date_period": "2026-08",
+      "location_region": "Delft",
+      "asset_pseudonym": "AS-WO-002",
+      "description": "Werkorder: omgewaaide boom gemeld",
+      "classification": "intern",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    },
+    {
+      "source": "schadeclaim",
+      "record_id": "SCH-P-SCN-002",
+      "date_period": "2026-08",
+      "location_region": "Delft",
+      "claimant_pseudonym": "PER-CLAIM-002",
+      "description": "schade aan auto en woning",
+      "classification": "vertrouwelijk",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    },
+    {
+      "source": "herstelbedrijf",
+      "record_id": "HRB-P-SCN-002",
+      "date_period": "2026-08",
+      "location_region": "Delft",
+      "person_pseudonym": "PER-HRB-002",
+      "description": "herstelwerkzaamheden aan voertuig",
+      "classification": "vertrouwelijk",
+      "access_roles": [
+        "ambtenaar"
+      ]
+    }
+  ]
+}
